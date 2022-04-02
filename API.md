@@ -1,6 +1,8 @@
 ## API
 > [GET /chromium/init/](https://github.com/lgewst/snu-helper-tool-project/wiki/API/#initialize) chromium repo, webosose repo, version 초기 설정  
-> [GET /chromium/dir](https://github.com/lgewst/snu-helper-tool-project/wiki/API/#directory-list) directory list  
+> [GET /chromium/dir/](https://github.com/lgewst/snu-helper-tool-project/wiki/API/#directory-list) directory list  
+> [GET /chromium/file/](https://github.com/lgewst/snu-helper-tool-project/wiki/API/#file) file  
+> [GET /scale/dir/](https://github.com/lgewst/snu-helper-tool-project/wiki/API/#version-scale) 버전 규모 directory list  
 
 ## initialize
 - **URL**
@@ -87,6 +89,131 @@
           {
             "name": string,  
             "path": string
+          },  
+          ...
+        ]
+      }
+      ```
+- **Error Response**   
+    - Uninitialized  
+      **Code:** 400   
+      **Content**
+      ```
+      {"message": "Initialize repositories and version first!"}
+      ```
+    - Invalid path (path가 없거나)  
+      **Code:** 400   
+      **Content**
+      ```
+      {"message": "Invalid path"}
+      ```
+- **Sample Call**:
+- **Notes**: 
+    - "directories"에 `../`도 담겨있다. (root가 아닌경우)
+
+
+## file  
+- **URL**
+
+  /chromium/file/
+
+- **Method**
+
+  `GET`
+
+- **URL Params**
+
+  **필수**
+  `path`: target file path (chromium/src 기준 상대경로)  
+
+- **Data Params**
+  
+  NONE
+
+- **Success Response**
+    - **Code:** 200   
+      **Content**
+      ```
+      {
+        "conflicts": [
+          {
+            "id": string,
+            "code": [
+              {
+                "line": int,
+                "content": string,  // "\n"은 뺌
+              }, ...
+            ],
+            "blame": [
+              {
+                "commit_id": string,
+                "line_start": int,
+                "line_end": int,
+                "email": string,
+                "date": string  // format XXXX-XX-XX XX:XX:XX (ex. "2021-01-27 01:32:55")
+              }, ...
+            ]
+          },
+          ...
+        ]
+      }
+      ```
+- **Error Response**   
+    - Uninitialized  
+      **Code:** 400   
+      **Content**
+      ```
+      {"message": "Initialize repositories and version first!"}
+      ```
+    - Invalid path (path가 없거나)  
+      **Code:** 400   
+      **Content**
+      ```
+      {"message": "Invalid path"}
+      ```
+- **Sample Call**:
+- **Notes**: 
+    - "directories"에 `../`도 담겨있다. (root가 아닌경우)
+
+
+## version scale   
+- **URL**
+
+  /scale/dir/
+
+- **Method**
+
+  `GET`
+
+- **URL Params**
+
+  `path`: target directory path (chromium/src 기준 상대경로)  
+    - path가 주어지지 않으면 자동으로 `./`랑 같다고 간주함
+
+- **Data Params**
+  
+  NONE
+
+- **Success Response**
+    - **Code:** 200   
+      **Content**
+      ```
+      {
+        "directories": [
+          {
+            "name": string,
+            "path": string,
+            "insertion": int,
+            "deletion": int
+          },
+          ...
+        ],
+        "files": [
+          {
+            "name": string,  
+            "path": string,
+            "insertion": int,
+            "deletion": int
           },  
           ...
         ]
