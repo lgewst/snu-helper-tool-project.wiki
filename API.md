@@ -123,7 +123,7 @@
 
 - **URL Params**
 
-  **필수**
+  **필수**  
   `path`: target file path (chromium/src 기준 상대경로)  
 
 - **Data Params**
@@ -173,7 +173,6 @@
       ```
 - **Sample Call**:
 - **Notes**: 
-    - "directories"에 `../`도 담겨있다. (root가 아닌경우)
 
 
 ## version scale   
