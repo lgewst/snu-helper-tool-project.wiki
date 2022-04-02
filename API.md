@@ -2,7 +2,7 @@
 > [GET /chromium/init/](https://github.com/lgewst/snu-helper-tool-project/wiki/API/#initialize) chromium repo, webosose repo, version 초기 설정  
 > [GET /chromium/dir/](https://github.com/lgewst/snu-helper-tool-project/wiki/API/#directory-list) directory list  
 > [GET /chromium/file/](https://github.com/lgewst/snu-helper-tool-project/wiki/API/#file) file  
-> [GET /scale/dir/](https://github.com/lgewst/snu-helper-tool-project/wiki/API/#version-scale) 버전 규모 directory list  
+> [GET /diff/dir/](https://github.com/lgewst/snu-helper-tool-project/wiki/API/#version-scale) 버전 규모 directory list  
 
 ## initialize
 - **URL**
@@ -178,7 +178,7 @@
 ## version scale   
 - **URL**
 
-  /scale/dir/
+  /diff/dir/
 
 - **Method**
 
