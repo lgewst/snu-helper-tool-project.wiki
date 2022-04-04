@@ -37,19 +37,28 @@
       **Code:** 400   
       **Content**
       ```
-      {"message": "Invalid chromium repo"}
+      {
+        "error_code": 10001,
+        "message": "Invalid chromium repo"
+      }
       ```
     - Invalid webosose repo  
       **Code:** 400   
       **Content**
       ```
-      {"message": "Invalid webosose repo"}
+      {
+        "error_code": 10002,
+        "message": "Invalid webosose repo"
+      }
       ```
     - Invalid version  
       **Code:** 400   
       **Content**
       ```
-      {"message": "Invalid version"}
+      {
+        "error_code": 10003,
+        "message": "Invalid version"
+      }
       ```
 - **Sample Call**:
 - **Notes**: 
@@ -99,13 +108,19 @@
       **Code:** 400   
       **Content**
       ```
-      {"message": "Initialize repositories and version first!"}
+      {
+        "error_code": 10000,
+        "message": "Initialize repositories and version first!"
+      }
       ```
     - Invalid path (path가 없거나)  
       **Code:** 400   
       **Content**
       ```
-      {"message": "Invalid path"}
+      {
+        "error_code": 10004,
+        "message": "Invalid path"
+      }
       ```
 - **Sample Call**:
 - **Notes**: 
@@ -163,13 +178,19 @@
       **Code:** 400   
       **Content**
       ```
-      {"message": "Initialize repositories and version first!"}
+      {
+        "error_code": 10000,
+        "message": "Initialize repositories and version first!"
+      }
       ```
     - Invalid path (path가 없거나)  
       **Code:** 400   
       **Content**
       ```
-      {"message": "Invalid path"}
+      {
+        "error_code": 10004,
+        "message": "Invalid path"
+      }
       ```
 - **Sample Call**:
 - **Notes**: 
@@ -223,13 +244,19 @@
       **Code:** 400   
       **Content**
       ```
-      {"message": "Initialize repositories and version first!"}
+      {
+        "error_code": 10000,
+        "message": "Initialize repositories and version first!"
+      }
       ```
     - Invalid path (path가 없거나)  
       **Code:** 400   
       **Content**
       ```
-      {"message": "Invalid path"}
+      {
+        "error_code": 10004,
+        "message": "Invalid path"
+      }
       ```
 - **Sample Call**:
 - **Notes**: 
