@@ -167,7 +167,6 @@
                 "author_name": string,
                 "author_email": string,
                 "date": string  // format XXXX-XX-XX XX:XX:XX (ex. "2021-01-27 01:32:55")
-                "content": string  // codes
               }, ...
             ]
           },
