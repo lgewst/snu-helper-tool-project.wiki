@@ -163,6 +163,7 @@
               {
                 "commit_id": string,
                 "commit_url": string,  
+                "review_url": string,  
                 "line_start": int,
                 "line_end": int,
                 "author_name": string,
