@@ -157,6 +157,7 @@
               {
                 "line": int,
                 "content": string,  // "\n"은 뺌
+                "function": string,
               }, ...
             ],
             "blame": [
