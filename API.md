@@ -225,6 +225,8 @@
       {
         "total_insertion": int,
         "total_deletion": int,
+        "current_version": string,
+        "target_version": string,
         "directories": [
           {
             "name": string,
