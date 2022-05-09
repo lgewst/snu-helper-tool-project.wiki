@@ -223,6 +223,8 @@
       **Content**
       ```
       {
+        "total_insertion": int,
+        "total_deletion": int,
         "directories": [
           {
             "name": string,
