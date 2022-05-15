@@ -1,5 +1,5 @@
 ## API
-> [GET /diff/dir/](https://github.com/lgewst/snu-helper-tool-project/wiki/API/#version-scale) 버전 규모 directory list  
+> [GET /diff/dir/](https://github.com/lgewst/snu-helper-tool-project/wiki/Diff/#version-scale) 버전 규모 directory list  
 
 ## version scale   
 - **URL**
