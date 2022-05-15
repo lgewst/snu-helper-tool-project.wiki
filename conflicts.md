@@ -3,7 +3,7 @@
 
 ## later update
 
-target_version 이후의 변경사항을 response
+target_version 이후의 변경사항
 
 - **URL**
 
