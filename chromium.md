@@ -163,7 +163,7 @@
               {
                 "commit_id": string,
                 "commit_url": string,  
-                "review_url": string,  
+                "review_url": string,  // 없으면 ""
                 "author_url": string,  
                 "line_start": int,
                 "line_end": int,
