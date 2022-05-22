@@ -204,3 +204,44 @@
 - **Notes**: 
 
 
+## related commit  
+- **URL**
+
+  /chromium/conflict/{id}/related
+
+- **Method**
+
+  `GET`
+
+- **URL Params**
+
+  **필수**  
+  `line_num`: target file's line number  
+  `commit_num`: related commit numbers
+
+- **Data Params**
+  
+  NONE
+
+- **Success Response**
+    - **Code:** 200   
+      **Content**
+      ```
+      {
+        "commit_urls": string,
+      }
+      ```
+- **Error Response**   
+    - Uninitialized  
+      **Code:** 400   
+      **Content**
+      ```
+      {
+        "error_code": 10000,
+        "message": "Initialize repositories and version first!"
+      }
+      ```
+- **Sample Call**:
+- **Notes**: 
+
+
