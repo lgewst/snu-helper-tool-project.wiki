@@ -16,7 +16,7 @@ target_version 이후의 변경사항
 - **URL Params**
 
   **필수**  
-  `path`: chromium file path
+  `path`: chromium file path  
   `later_version`: 변경사항을 알고싶은 이후 버전 (ex. `94.0.4606.0`)  
 
 - **Data Params**
