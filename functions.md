@@ -34,15 +34,19 @@ target_version 이후의 변경사항
         "later_version": string
         "target_version_code": [
           {
+            "index": int,
             "line": int,
             "content": string,  // "\n"은 뺌
+            "type": string  // {"none", "deleted", "no change"} 중 하나
           },
           ...
         ],
         "later_version_code": [
           {
+            "index": int,
             "line": int,
             "content": string,  // "\n"은 뺌
+            "type": string  // {"none", "inserted", "no change"} 중 하나
           },
           ...
         ],
@@ -61,10 +65,7 @@ target_version 이후의 변경사항
             }
           },
           ...
-        ],
-        "summary": {
-          // to be added
-        }
+        ]
       }
       ```
 - **Error Response**   
