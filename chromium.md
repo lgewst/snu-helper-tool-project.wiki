@@ -2,7 +2,7 @@
 > [GET /chromium/init/](https://github.com/lgewst/snu-helper-tool-project/wiki/chromium/#initialize) chromium repo, webosose repo, version 초기 설정  
 > [GET /chromium/dir/](https://github.com/lgewst/snu-helper-tool-project/wiki/chromium/#directory-list) directory list  
 > [GET /chromium/file/](https://github.com/lgewst/snu-helper-tool-project/wiki/chromium/#file) file  
-> [GET /chromium/conflict/{id}/related/](https://github.com/lgewst/snu-helper-tool-project/wiki/chromium/#related-commit) related commit  
+> [GET /chromium/conflict/{conflict_id}/related/](https://github.com/lgewst/snu-helper-tool-project/wiki/chromium/#related-commit) related commit  
 
 ## initialize
 - **URL**
