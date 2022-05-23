@@ -2,6 +2,7 @@
 > [GET /chromium/init/](https://github.com/lgewst/snu-helper-tool-project/wiki/chromium/#initialize) chromium repo, webosose repo, version 초기 설정  
 > [GET /chromium/dir/](https://github.com/lgewst/snu-helper-tool-project/wiki/chromium/#directory-list) directory list  
 > [GET /chromium/file/](https://github.com/lgewst/snu-helper-tool-project/wiki/chromium/#file) file  
+> [GET /chromium/blame/](https://github.com/lgewst/snu-helper-tool-project/wiki/chromium/#blame) blame  
 > [GET /chromium/conflict/{conflict_id}/related/](https://github.com/lgewst/snu-helper-tool-project/wiki/chromium/#related-commit) related commit  
 
 ## initialize
@@ -159,7 +160,60 @@
                 "content": string,  // "\n"은 뺌
                 "function": string,
               }, ...
-            ],
+            ]
+          },
+          ...
+        ]
+      }
+      ```
+- **Error Response**   
+    - Uninitialized  
+      **Code:** 400   
+      **Content**
+      ```
+      {
+        "error_code": 10000,
+        "message": "Initialize repositories and version first!"
+      }
+      ```
+    - Invalid path (path가 없거나)  
+      **Code:** 400   
+      **Content**
+      ```
+      {
+        "error_code": 10004,
+        "message": "Invalid path"
+      }
+      ```
+- **Sample Call**:
+- **Notes**: 
+
+## blame  
+- **URL**
+
+  /chromium/blame/
+
+- **Method**
+
+  `GET`
+
+- **URL Params**
+
+  **필수**  
+  `path`: target file path (chromium/src 기준 상대경로)  
+
+- **Data Params**
+  
+  NONE
+
+- **Success Response**
+    - **Code:** 200   
+      **Content**
+      ```
+      {
+        "conflicts": [
+          {
+            "id": string,
             "blame": [
               {
                 "commit_id": string,
