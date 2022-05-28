@@ -1,5 +1,5 @@
 ## API
-> [GET /functions/{function_name}/later/](https://github.com/lgewst/snu-helper-tool-project/wiki/functions/#later-update) later update
+> [GET /functions/later/](https://github.com/lgewst/snu-helper-tool-project/wiki/functions/#later-update) later update
 
 ## later update
 
@@ -7,7 +7,7 @@ target_version 이후의 변경사항
 
 - **URL**
 
-  /functions/{function_name}/later/
+  /functions/later/
 
 - **Method**
 
@@ -18,6 +18,7 @@ target_version 이후의 변경사항
   **필수**  
   `path`: chromium file path  
   `later_version`: 변경사항을 알고싶은 이후 버전 (ex. `94.0.4606.0`)  
+  `func`: function name  
 
 - **Data Params**
   
@@ -76,6 +77,30 @@ target_version 이후의 변경사항
       {
         "error_code": 10000,
         "message": "Initialize repositories and version first!"
+      }
+      ```
+    - 해당 버전이 존재하지 않음  
+      **Code:** 400   
+      **Content**
+      ```
+      {
+        "message": "Invalid version '{version}'"
+      }
+      ```
+    - 해당 버전의 path가 없음  
+      **Code:** 400   
+      **Content**
+      ```
+      {
+        "message": "Path '{path}' dose not exist in '{version}'"
+      }
+      ```
+    - webos에서 만들어진 함수인 경우 or 함수를 찾지 못함  
+      **Code:** 400   
+      **Content**
+      ```
+      {
+        "message": "function '{fname}': no match" 
       }
       ```
 - **Sample Call**:
