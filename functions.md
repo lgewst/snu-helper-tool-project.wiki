@@ -1,5 +1,5 @@
 ## API
-> [GET /functions/later/](https://github.com/lgewst/snu-helper-tool-project/wiki/functions/#later-update) later update
+> [GET /functions/later/](https://github.com/lgewst/snu-helper-tool-project/wiki/functions/#later-update) later update  
 > [GET /functions/diff/](https://github.com/lgewst/snu-helper-tool-project/wiki/functions/#comparison-of-two-version-function) comparison of two version function
 
 ## later update
