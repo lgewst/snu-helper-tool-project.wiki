@@ -113,7 +113,7 @@ target_version 이후의 변경사항
 
 - **URL**
 
-  /functions/later/
+  /functions/diff/
 
 - **Method**
 
