@@ -1,5 +1,6 @@
 ## API
 > [GET /functions/later/](https://github.com/lgewst/snu-helper-tool-project/wiki/functions/#later-update) later update
+> [GET /functions/diff/](https://github.com/lgewst/snu-helper-tool-project/wiki/functions/#comparison-of-two-version-function) comparison of two version function
 
 ## later update
 
@@ -103,6 +104,63 @@ target_version 이후의 변경사항
         "message": "function '{fname}': no match" 
       }
       ```
+- **Sample Call**:
+- **Notes**: 
+
+## comparison of two version function
+
+target_version 이후의 변경사항
+
+- **URL**
+
+  /functions/later/
+
+- **Method**
+
+  `GET`
+
+- **URL Params**
+
+  **필수**  
+  `path`: chromium file path  
+  `func`: function name  
+  `left_id`: 왼쪽에 보여줄 커밋 id  
+  `right_id`: 오른쪽에 보여줄 커밋 id  
+
+- **Data Params**
+  
+  NONE
+
+- **Success Response**
+    - **Code:** 200   
+      **Content**
+      ```
+      {
+        "name": string  // function name
+        "path": string  // file path
+        "left_id": string
+        "right_id": string
+        "left_code": [
+          {
+            "index": int,
+            "line": int,
+            "content": string,  // "\n"은 뺌
+            "type": string  // {"none", "deleted", "no change"} 중 하나
+          },
+          ...
+        ],
+        "right_code": [
+          {
+            "index": int,
+            "line": int,
+            "content": string,  // "\n"은 뺌
+            "type": string  // {"none", "inserted", "no change"} 중 하나
+          },
+          ...
+        ]
+      }
+      ```
+- **Error Response**   
 - **Sample Call**:
 - **Notes**: 
 
