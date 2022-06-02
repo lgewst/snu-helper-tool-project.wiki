@@ -34,6 +34,8 @@ target_version 이후의 변경사항
         "path": string  // file path
         "target_version": string
         "later_version": string
+        "left_id": string
+        "right_id": string
         "target_version_code": [
           {
             "index": int,
