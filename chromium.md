@@ -22,7 +22,7 @@
   `webosose_repo`: webosose repo path (ex. `/home/seunghan/chromium91`)  
   `current_version`: current version (ex. `91.0.4472.0`)  
   `target_version`: target version (ex. `92.0.4515.0`)  
-  `webos_fetch_id`: webos fetchf id (ex. `7cef9376f8f6f59d7dc8f572716c1aaf28b3d9b2`)
+  `webos_patch_id`: webos fetchf id (ex. `7cef9376f8f6f59d7dc8f572716c1aaf28b3d9b2`)
 
 - **Data Params**
   
