@@ -4,6 +4,7 @@
 > [GET /chromium/file/](https://github.com/lgewst/snu-helper-tool-project/wiki/chromium/#file) file  
 > [GET /chromium/blame/](https://github.com/lgewst/snu-helper-tool-project/wiki/chromium/#blame) blame  
 > [GET /chromium/conflict/{conflict_id}/related/](https://github.com/lgewst/snu-helper-tool-project/wiki/chromium/#related-commit) related commit  
+> [GET /chromium/author/](https://github.com/lgewst/snu-helper-tool-project/wiki/chromium/#author-url) author url  
 
 ## initialize
 - **URL**
@@ -300,4 +301,45 @@
 - **Sample Call**:
 - **Notes**: 
 
+
+## author url  
+- **URL**
+
+  /chromium/author/
+
+- **Method**
+
+  `GET`
+
+- **URL Params**
+
+  **필수**    
+  `commit_id`: commit id  
+  `author_email`: author url  
+
+- **Data Params**
+  
+  NONE
+
+- **Success Response**
+    - **Code:** 200   
+      **Content**
+      ```
+      {
+        "commit_id": string,
+        "author_urls": string,
+      }
+      ```
+- **Error Response**   
+    - Uninitialized  
+      **Code:** 400   
+      **Content**
+      ```
+      {
+        "error_code": 10000,
+        "message": "Initialize repositories and version first!"
+      }
+      ```
+- **Sample Call**:
+- **Notes**: 
 
