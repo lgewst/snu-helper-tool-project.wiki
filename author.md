@@ -2,7 +2,7 @@
 > [GET /author/related/](https://github.com/lgewst/snu-helper-tool-project/wiki/author/#related-commit) related commit  
 > [GET /author/url/](https://github.com/lgewst/snu-helper-tool-project/wiki/author/#author-url) author url  
 
-## author url  
+## related commit  
 - **URL**
 
   /author/related/
